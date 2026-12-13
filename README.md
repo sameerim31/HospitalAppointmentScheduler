@@ -102,6 +102,4 @@ Enter `0` to leave a menu. On the main menu, `0` closes the program.
 | File | Purpose |
 | --- | --- |
 | `main.cpp` | The full program: data, menus, booking rules, and reports |
-| `HospitalAppointmentScheduler.slnx` | Visual Studio solution |
-| `HospitalAppointmentScheduler.vcxproj` | C++ console project settings |
 | `.gitignore` | Leaves build output and Visual Studio cache files out of Git |
