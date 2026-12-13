@@ -79,23 +79,6 @@ A booking is accepted only after these checks, in order:
 
 The fee is rounded to the nearest cent before it is added to `patBill`. Cancelling uses the same calculation, so the amount removed matches the amount that was added.
 
-## How to run
-
-Open `HospitalAppointmentScheduler.slnx` in Visual Studio and start the console app (F5).
-
-From a terminal, with g++:
-
-```bash
-g++ -std=c++20 -o HospitalAppointmentScheduler main.cpp
-```
-
-Use the menus in this order:
-
-1. **Registration** — set up the 3 doctors, then register patients.
-2. **Booking and Cancelling** — book, cancel, or move appointments.
-3. **Billing and Reports** — read bills, the day schedule, and the summary figures.
-
-Enter `0` to leave a menu. On the main menu, `0` closes the program.
 
 ## Project files
 
